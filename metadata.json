@@ -1,0 +1,6 @@
+{
+  "name": "InterviewIQ",
+  "description": "AI-powered interactive interview coach that analyzes your resume against target job descriptions, generates tailored behavioral and technical questions, conducts real-time mock interviews, and provides comprehensive performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
